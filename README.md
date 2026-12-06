@@ -10,7 +10,7 @@ The starter includes a home page, a health endpoint, and a passing health endpoi
 - Git
 - GitHub and Render accounts for the deployment sections
 
-## Get started
+## Getting started
 
 Clone the starter into a new folder:
 
